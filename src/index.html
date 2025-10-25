@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Cart System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-500 min-h-screen flex flex-col items-center p-6">
+
+  <h1 class="text-2xl font-bold mb-6 text-white">Simple Cart System</h1>
+
+  <div class="grid grid-cols-2 gap-6 w-full max-w-5xl">
+
+    <!-- PRODUCTS -->
+    <div class="bg-blue-300 p-6 rounded-2xl shadow-lg">
+      <h2 class="text-xl font-semibold mb-4 text-center">Products</h2>
+      <div id="product-list" class="grid gap-4">
+   
+        <div class="bg-yellow-500 text-white p-4 rounded-xl shadow-md hover:bg-rose-600 transition">
+          <h3 class="font-bold text-lg">Piattos</h3>
+          <p class="text-sm">Very Short Description</p>
+          <p class="mt-1 font-semibold">₱20.00</p>
+          <button class="mt-2 bg-white text-rose-600 font-semibold py-1 px-3 rounded-lg hover:bg-gray-100">Add to Cart</button>
+        </div>
+
+        <div class="bg-yellow-500 text-white p-4 rounded-xl shadow-md hover:bg-rose-600 transition">
+          <h3 class="font-bold text-lg">Chicharon ni Mang Juan</h3>
+          <p class="text-sm">Very Short Description</p>
+          <p class="mt-1 font-semibold">₱15.00</p>
+          <button class="mt-2 bg-white text-rose-600 font-semibold py-1 px-3 rounded-lg hover:bg-gray-100">Add to Cart</button>
+        </div>
+
+        <div class="bg-yellow-500 text-white p-4 rounded-xl shadow-md hover:bg-rose-600 transition">
+          <h3 class="font-bold text-lg">Clover</h3>
+          <p class="text-sm">Very Short Description</p>
+          <p class="mt-1 font-semibold">₱15.00</p>
+          <button class="mt-2 bg-white text-rose-600 font-semibold py-1 px-3 rounded-lg hover:bg-gray-100">Add to Cart</button>
+        </div>
+
+        <div class="bg-yellow-500 text-white p-4 rounded-xl shadow-md hover:bg-rose-600 transition">
+          <h3 class="font-bold text-lg">Sienna</h3>
+          <p class="text-sm">Very Short Description</p>
+          <p class="mt-1 font-semibold">₱2.00</p>
+          <button class="mt-2 bg-white text-rose-600 font-semibold py-1 px-3 rounded-lg hover:bg-gray-100">Add to Cart</button>
+        </div>
+
+        <div class="bg-yellow-500 text-white p-4 rounded-xl shadow-md hover:bg-rose-600 transition">
+          <h3 class="font-bold text-lg">Bangs</h3>
+          <p class="text-sm">Very Short Description</p>
+          <p class="mt-1 font-semibold">₱2.00</p>
+          <button class="mt-2 bg-white text-rose-600 font-semibold py-1 px-3 rounded-lg hover:bg-gray-100">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CART -->
+    <div class="bg-blue-400 p-6 rounded-2xl shadow-lg">
+      <h2 class="text-xl font-semibold mb-4 text-center">Cart</h2>
+      <ul id="cart-items" class="mb-4">
+        <!-- No items in cart -->
+      </ul>
+      <div class="text-right font-bold text-lg text-white">
+        Total: ₱<span id="total">0.00</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
